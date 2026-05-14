@@ -2,7 +2,8 @@
 
 Rebel's Kart is a next-generation, full-stack MERN e-commerce platform designed with a **Warm Minimalist** aesthetic and powered by **AI-driven features**. It provides a seamless experience for both customers and sellers through a unified, high-performance architecture.
 
-![Rebel's Kart Banner](https://images.unsplash.com/photo-1557821552-17105176677c?w=1200&q=80)
+![Rebel's Kart Banner](https://images.unsplash.com/photo-1557821552-17105176677c?w=1200&q=80) <img width="1356" height="710" alt="Screenshot 2026-05-12 142730" src="https://github.com/user-attachments/assets/c3b19513-a2ac-4c34-9d94-d43abb367f5b" />
+
 
 ---
 
@@ -110,11 +111,6 @@ Rebel's Kart uses a curated color palette and typography to create a premium fee
 - **Accent**: Indigo/Primary 600 (Actionable)
 - **Background**: Slate 50 (Clean Canvas)
 - **Animations**: Subtle, spring-based transitions for a tactile feel.
-
----
-
-## 📄 License
-This project is licensed under the MIT License.
 
 ---
 
